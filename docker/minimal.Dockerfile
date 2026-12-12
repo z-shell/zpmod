@@ -1,6 +1,6 @@
 # Minimal zpmod test environment
 # Simulates CI environment with basic zsh installation (no development headers)
-FROM ubuntu:22.04
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
 # Install minimal dependencies
 RUN apt-get update && apt-get install -y --no-install-recommends \

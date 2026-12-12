@@ -1,6 +1,6 @@
 # Documentation build environment for zpmod
 # Provides consistent documentation generation with Doxygen, GraphViz, and LaTeX support
-FROM ubuntu:22.04
+FROM ubuntu:26.04@sha256:a8417def3fc37c2d8cf513fe69ef871d415a45a27847779fae461c5047710edd
 
 # Prevent interactive prompts during package installation
 ENV DEBIAN_FRONTEND=noninteractive
